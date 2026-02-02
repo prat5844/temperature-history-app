@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Temperature History App</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>🌍 Monthly Temperature History</h1>
+
+    <!-- THEME TOGGLE -->
+    <div class="controls">
+      <button id="themeToggle">🌗 Toggle Theme</button>
+    </div>
+
+    <!-- RANGE SELECTION -->
+    <div class="controls">
+      <label>Start Month</label>
+      <input type="month" id="startDate">
+
+      <label>End Month</label>
+      <input type="month" id="endDate">
+
+      <button id="startBtn">Fetch Data</button>
+    </div>
+
+    <!-- EXACT MONTH -->
+    <div class="controls">
+      <label>Exact Month</label>
+      <input type="month" id="singleMonth">
+
+      <button onclick="getExactMonthTemp()">Get Month</button>
+    </div>
+
+    <!-- CSV EXPORT -->
+    <div class="controls">
+      <button onclick="downloadCSV()">⬇️ Download CSV</button>
+    </div>
+
+    <!-- OUTPUT -->
+    <div id="output"></div>
+
+    <!-- GRAPH -->
+    <canvas id="tempChart"></canvas>
+
+  </div>
+
+  <!-- Chart.js MUST be before script.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <!-- Main JavaScript -->
+  <script src="script.js"></script>
+
+</body>
+</html>
